@@ -13,7 +13,8 @@ This library is being used to display the map in map view.  We've run into a few
 
 
 ##Libraries that we attempted to use, but discarded:
-angular-grid: this worked very well, but had compatibility issues running alongside photoswipe.  Angular-grid is a great option, specifically because it provides animations on load and page resize which look nice.  If we decide against using photoswipe, we should consider using this over ngFlowGrid.
+angular-grid: https://github.com/s-yadav/angulargrid
+This worked very well, but had compatibility issues running alongside photoswipe.  Angular-grid is a great option, specifically because it provides animations on load and page resize which look nice.  If we decide against using photoswipe, we should consider using this over ngFlowGrid.
 
 Angular cards: https://material.angularjs.org/latest/demo/card
 Our original plan for the thumbnail view, this built in library did not display as we wanted, so we looked elsewhere.  I'm sure with proper customization it could work to fit our needs, but currently ngFlowGrid does what we want with no hassle.
